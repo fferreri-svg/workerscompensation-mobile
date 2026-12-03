@@ -1,0 +1,151 @@
+{
+  "report_date": "2026-12-03",
+  "generated_at": "2026-12-03T14:21:57.738677+00:00",
+  "new_candidate_count": 3,
+  "new_candidates": [
+    {
+      "id": "69862bfccabec9795743fb96f98650edbb096f5fda5deb77fb20b4d2090bf013",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26006590_229_12022026_15462333_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    },
+    {
+      "id": "fbb38b0cf91534e7e02796a9d7f0605aef5dadbcc59040c36d726fef075ec51c",
+      "case_name_or_title": "Final Order Denying Entitlement to Contested Attorney Fee",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/23009882_358_12022026_14524535_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    },
+    {
+      "id": "2d95b186521a0814c12b0b1284f7bcb82fd35a9e1ab860b89edcf29e8e3657bf",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/23032249_229_12022026_11562505_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "ca-wcab",
+      "name": "Workers' Compensation Appeals Board \u2014 Panel Decisions",
+      "jurisdiction": "California",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "candidate_links_seen": 5952
+    },
+    {
+      "id": "ca-wcab-enbanc",
+      "name": "Workers' Compensation Appeals Board \u2014 En Banc Decisions",
+      "jurisdiction": "California",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
+      "candidate_links_seen": 103
+    },
+    {
+      "id": "fl-ojcc",
+      "name": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "jurisdiction": "Florida",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 3,
+      "error": null,
+      "final_url": "https://www.jcc.state.fl.us/JCC/Decisions/",
+      "candidate_links_seen": 13
+    },
+    {
+      "id": "tx-dwc",
+      "name": "Division of Workers' Compensation \u2014 Administrative Decisions",
+      "jurisdiction": "Texas",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.tdi.texas.gov/WC/admindecisions.html",
+      "candidate_links_seen": 30
+    },
+    {
+      "id": "nc-ic",
+      "name": "Industrial Commission \u2014 Judicial Decisions",
+      "jurisdiction": "North Carolina",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.ic.nc.gov/legal-resources/judicial-decisions",
+      "candidate_links_seen": 4
+    },
+    {
+      "id": "mn-wcca",
+      "name": "Workers' Compensation Court of Appeals \u2014 Decisions Search",
+      "jurisdiction": "Minnesota",
+      "status": "manual_review_required",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": null
+    },
+    {
+      "id": "ny-wcb",
+      "name": "Workers' Compensation Board \u2014 Hearings and Decisions",
+      "jurisdiction": "New York",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.wcb.ny.gov/content/main/hearings.jsp",
+      "candidate_links_seen": 9
+    },
+    {
+      "id": "ecab",
+      "name": "Employees' Compensation Appeals Board \u2014 Decisions and Orders",
+      "jurisdiction": "Federal",
+      "status": "source_error",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "brb",
+      "name": "Benefits Review Board \u2014 Decisions",
+      "jurisdiction": "Federal",
+      "status": "source_error",
+      "checked_at": "2026-12-03T14:21:57.738677+00:00",
+      "new_candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "coverage_notice": "This is a pilot discovery report. A source fetch is not proof of complete coverage. Candidates require verification; source errors and manual-review sources are reported separately."
+}
