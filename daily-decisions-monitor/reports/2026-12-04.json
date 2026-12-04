@@ -1,0 +1,167 @@
+{
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04T13:29:06.973978+00:00",
+  "new_candidate_count": 4,
+  "new_candidates": [
+    {
+      "id": "829b10aa1071fe6a04905898d8a22fa90d30c4abcc508a42a8a25e96c65032e7",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26011010_229_12032026_20252669_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    },
+    {
+      "id": "d6a1bb881b8528f93fef28e358da7158b579001d04f4f293aab516cdd333d909",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/21012021_229_12032026_17255125_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    },
+    {
+      "id": "63ec06272673af56f40f763553c73706a33b5524b92a6f393cacb73ab8737b1a",
+      "case_name_or_title": "Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/25015892_229_12032026_16192262_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    },
+    {
+      "id": "1e701de32d94f6fe1c435d71c18f261fbdf3bd9529a80299e695ac6c1318de7e",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26002529_229_12032026_10015211_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
+    }
+  ],
+  "source_checks": [
+    {
+      "id": "ca-wcab",
+      "name": "Workers' Compensation Appeals Board \u2014 Panel Decisions",
+      "jurisdiction": "California",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "candidate_links_seen": 5952
+    },
+    {
+      "id": "ca-wcab-enbanc",
+      "name": "Workers' Compensation Appeals Board \u2014 En Banc Decisions",
+      "jurisdiction": "California",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
+      "candidate_links_seen": 103
+    },
+    {
+      "id": "fl-ojcc",
+      "name": "Office of the Judges of Compensation Claims \u2014 Decisions",
+      "jurisdiction": "Florida",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 4,
+      "error": null,
+      "final_url": "https://www.jcc.state.fl.us/JCC/Decisions/",
+      "candidate_links_seen": 16
+    },
+    {
+      "id": "tx-dwc",
+      "name": "Division of Workers' Compensation \u2014 Administrative Decisions",
+      "jurisdiction": "Texas",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.tdi.texas.gov/WC/admindecisions.html",
+      "candidate_links_seen": 30
+    },
+    {
+      "id": "nc-ic",
+      "name": "Industrial Commission \u2014 Judicial Decisions",
+      "jurisdiction": "North Carolina",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.ic.nc.gov/legal-resources/judicial-decisions",
+      "candidate_links_seen": 4
+    },
+    {
+      "id": "mn-wcca",
+      "name": "Workers' Compensation Court of Appeals \u2014 Decisions Search",
+      "jurisdiction": "Minnesota",
+      "status": "manual_review_required",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": null
+    },
+    {
+      "id": "ny-wcb",
+      "name": "Workers' Compensation Board \u2014 Hearings and Decisions",
+      "jurisdiction": "New York",
+      "status": "checked_candidates_found",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": null,
+      "final_url": "https://www.wcb.ny.gov/content/main/hearings.jsp",
+      "candidate_links_seen": 9
+    },
+    {
+      "id": "ecab",
+      "name": "Employees' Compensation Appeals Board \u2014 Decisions and Orders",
+      "jurisdiction": "Federal",
+      "status": "source_error",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "brb",
+      "name": "Benefits Review Board \u2014 Decisions",
+      "jurisdiction": "Federal",
+      "status": "source_error",
+      "checked_at": "2026-12-04T13:29:06.973978+00:00",
+      "new_candidates": 0,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "coverage_notice": "This is a pilot discovery report. A source fetch is not proof of complete coverage. Candidates require verification; source errors and manual-review sources are reported separately."
+}
