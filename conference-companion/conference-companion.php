@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: WorkersCompensation.com Conference Companion
- * Description: A mobile-first conference workspace for session notes, slide photos, contacts, exhibitors and follow-ups.
- * Version: 0.1.0
+ * Description: A mobile-first, text-only conference workspace for session notes, contacts, exhibitors and follow-ups.
+ * Version: 0.2.0
  * Author: WorkersCompensation.com
  * Text Domain: wc-conference-companion
  */
@@ -10,7 +10,7 @@
 if (!defined('ABSPATH')) { exit; }
 
 final class WC_Conference_Companion {
-    const VERSION = '0.1.0';
+    const VERSION = '0.2.0';
     const POST_TYPE = 'wc_cc_item';
     const REST_NS = 'wc-conference/v1';
 
@@ -42,18 +42,16 @@ final class WC_Conference_Companion {
     public function render_shortcode() {
         if (!is_user_logged_in()) {
             $login_url = wp_login_url(get_permalink());
-            return '<section class="wccc-login"><h2>Conference Companion</h2><p>Sign in to create your free, private conference workspace. Your notes and contacts are saved to your account.</p><a class="wccc-button" href="' . esc_url($login_url) . '">Sign in / Create an account</a></section>';
+            return '<section class="wccc-login"><h2>Conference Companion</h2><p>Sign in to create your free conference workspace. Your text notes and contact details are saved to your account.</p><a class="wccc-button" href="' . esc_url($login_url) . '">Sign in / Create an account</a></section>';
         }
 
         wp_enqueue_style('wc-conference-companion');
         wp_enqueue_script('wc-conference-companion');
         wp_localize_script('wc-conference-companion', 'WCCC_CONFIG', array(
             'apiRoot' => esc_url_raw(rest_url(self::REST_NS . '/records')),
-            'mediaRoot' => esc_url_raw(rest_url('wp/v2/media')),
             'nonce' => wp_create_nonce('wp_rest'),
             'userName' => wp_get_current_user()->display_name,
             'siteName' => get_bloginfo('name'),
-            'maxUpload' => wp_max_upload_size(),
         ));
 
         return '<div id="wc-conference-companion" class="wccc-app"><div class="wccc-loading">Loading your Conference Companion…</div></div>';
@@ -72,7 +70,7 @@ final class WC_Conference_Companion {
                 'permission_callback' => function() { return is_user_logged_in(); },
             ),
         ));
-        register_rest_route(self::REST_NS, '/records/(?P<id>\d+)', array(
+        register_rest_route(self::REST_NS, '/records/(?P<id>\\d+)', array(
             array(
                 'methods' => WP_REST_Server::DELETABLE,
                 'callback' => array($this, 'delete_record'),

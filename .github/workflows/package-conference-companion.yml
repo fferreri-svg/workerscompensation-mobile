@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - feature/conference-companion-wordpress
+      - feature/conference-companion-text-only
     paths:
       - "conference-companion/**"
       - ".github/workflows/package-conference-companion.yml"
