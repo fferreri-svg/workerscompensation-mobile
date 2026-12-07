@@ -18,12 +18,6 @@
   const icons = { conference: '▦', session: '▤', contact: '◎', exhibitor: '▣', task: '✓', idea: '✦' };
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = (s) => { if (!s) return ''; const d = new Date(s); return isNaN(d) ? esc(s) : d.toLocaleDateString(); };
-  const api = async (url, options={}) => {
-    const res = await fetch(url, { credentials:'same-origin', ...options, headers: { 'X-WP-Nonce':cfg.nonce, ...(options.headers||{}) } });
-    const data = await res.json().catch(()=>({}));
-    if (!res.ok) throw new Error(data.message || 'Something went wrong. Please try again.');
-    return data;
-  };
   const all = (kind) => state.records.filter(r => !kind || r.kind === kind);
   const count = (kind) => all(kind).length;
   const nav = [
@@ -58,7 +52,7 @@
   }
   function render() {
     const content = state.tab==='overview'?overview():state.tab==='export'?exportPage():listPage(state.tab);
-    root.innerHTML = header()+'<div class="wccc-shell">'+navHtml()+'<main class="wccc-main">'+notice()+content+'</main></div><footer class="wccc-footer">A free professional tool from <b>WorkersCompensation.com</b></footer>';
+    root.innerHTML = header()+'<div class="wccc-shell">'+navHtml()+'<main class="wccc-main">'+notice()+content+'</main></div><footer class="wccc-footer">A free professional tool from <b>WorkersCompensation.com</b> · Saved only in this browser — export a backup before switching devices</footer>';
   }
   function exportPage() {
     return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Export your conference data</h1><p class="wccc-subtitle">Download a backup of the information saved in this browser.</p></div></div><div class="wccc-export"><h3>Your information, in one file</h3><p>Export includes text-based conference details, session notes, contact details, exhibitor visits, ideas and follow-up tasks. No photos or image files are stored by Conference Companion.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button></div>';
@@ -102,7 +96,7 @@
         state.records.unshift(record);
         if (!saveLocal()) { state.records.shift(); throw new Error(state.notice); }
         modal.remove(); state.notice='Saved on this device.'; render();
-      } catch(err){ alert(err.message); btn.disabled=false; btn.textContent='Save to my workspace'; }
+      } catch(err){ alert(err.message); btn.disabled=false; btn.textContent='Save to this browser'; }
     });
   }
   root.addEventListener('click',async e=>{
