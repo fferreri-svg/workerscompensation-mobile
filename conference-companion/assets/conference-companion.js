@@ -82,7 +82,7 @@
   function openForm(kind) {
     root.insertAdjacentHTML('beforeend',form(kind));
     const modal=root.querySelector('.wccc-modal-backdrop');
-    modal.addEventListener('click',e=>{if(e.target===modal||e.target.closest('[data-close]')) modal.remove();});
+    modal.addEventListener('click',e=>{if(e.target===modal||e.target.matches('[data-close]')) modal.remove();});
     const formEl=modal.querySelector('form');
     formEl.addEventListener('submit',async e=>{
       e.preventDefault(); const btn=formEl.querySelector('[type=submit]'); btn.disabled=true; btn.textContent='Saving…';
