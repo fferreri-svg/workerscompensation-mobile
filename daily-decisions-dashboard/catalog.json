@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T01:41:04.944550+00:00",
+  "generated_at": "2026-12-07T12:17:33.301953+00:00",
   "latest_report_date": "2026-12-07",
-  "candidate_count": 52,
+  "candidate_count": 12,
   "source_checks": [
     {
       "id": "ca-wcab",
       "name": "Workers' Compensation Appeals Board — Panel Decisions",
       "jurisdiction": "California",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
@@ -19,8 +19,8 @@
       "name": "Workers' Compensation Appeals Board — En Banc Decisions",
       "jurisdiction": "California",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
-      "new_candidates": 52,
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
+      "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
       "candidate_links_seen": 145
@@ -30,7 +30,7 @@
       "name": "Office of the Judges of Compensation Claims — Decisions",
       "jurisdiction": "Florida",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.jcc.state.fl.us/JCC/Decisions/",
@@ -41,7 +41,7 @@
       "name": "Division of Workers' Compensation — Administrative Decisions",
       "jurisdiction": "Texas",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.tdi.texas.gov/WC/admindecisions.html",
@@ -52,7 +52,7 @@
       "name": "Industrial Commission — Judicial Decisions",
       "jurisdiction": "North Carolina",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.ic.nc.gov/legal-resources/judicial-decisions",
@@ -63,7 +63,7 @@
       "name": "Workers' Compensation Court of Appeals — Decisions Search",
       "jurisdiction": "Minnesota",
       "status": "manual_review_required",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "name": "Workers' Compensation Board — Hearings and Decisions",
       "jurisdiction": "New York",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.wcb.ny.gov/content/main/hearings.jsp",
@@ -83,7 +83,7 @@
       "name": "Employees' Compensation Appeals Board — Decisions and Orders",
       "jurisdiction": "Federal",
       "status": "source_error",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -92,7 +92,7 @@
       "name": "Benefits Review Board — Decisions",
       "jurisdiction": "Federal",
       "status": "source_error",
-      "checked_at": "2026-12-07T01:41:04.944550+00:00",
+      "checked_at": "2026-12-07T12:17:33.301953+00:00",
       "new_candidates": 0,
       "error": "HTTP Error 403: Forbidden"
     }
@@ -100,888 +100,208 @@
   "coverage_notice": "This is a pilot discovery report. A source fetch is not proof of complete coverage. Candidates require verification; source errors and manual-review sources are reported separately.",
   "decisions": [
     {
-      "id": "e96ce3689b5ab2bd694d7fdd4f422715d0f9b871496b8273e02710bc084fbc7b",
-      "case_name_or_title": "Joey M. Costa,",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "113dd65b75f91167f4b36c488ff449928181ce8f2430167b0931ec26c843aeab",
+      "case_name_or_title": "Order Awarding Contested Costs",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2006-EB-6.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/25030585_357_11302026_16584196_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-01"
     },
     {
-      "id": "18ee4401ceec5d28c81af35afedb93f953c5bf5d0673f4756140ce72859e3ada",
-      "case_name_or_title": "Bruce Knight,",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "fbb38b0cf91534e7e02796a9d7f0605aef5dadbcc59040c36d726fef075ec51c",
+      "case_name_or_title": "Final Order Denying Entitlement to Contested Attorney Fee",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2006-EB-5.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/23009882_358_12022026_14524535_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-03"
     },
     {
-      "id": "e625a20d152ff13cdcf4fa8e9fec9531c4f6d9d0e93785f1b5e3758a58664a90",
-      "case_name_or_title": "Elizabeth Aldi",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "69862bfccabec9795743fb96f98650edbb096f5fda5deb77fb20b4d2090bf013",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2006-EB-4.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26006590_229_12022026_15462333_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-03"
     },
     {
-      "id": "72900ba498cbb853c62e5600bb8fe24f48d6147dae42affcd8baabaf377443b7",
-      "case_name_or_title": "Mark Miceli",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "2d95b186521a0814c12b0b1284f7bcb82fd35a9e1ab860b89edcf29e8e3657bf",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/En_banc_Miceli/2006-EB-2.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/23032249_229_12022026_11562505_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-03"
     },
     {
-      "id": "bbcd0653f1a0d58917f38ab188b3409554af224a1b3f5443bea69d6e85f23119",
-      "case_name_or_title": "Judicial notice attachments and briefs",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Procedure / Jurisdiction"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/wcab/En_banc_Miceli/Miceli_.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "b08e58c0abdac704783856548127dc9e12d70430c13e6e89cddea31f0710a0c6",
-      "case_name_or_title": "Myrtle Vargas",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "829b10aa1071fe6a04905898d8a22fa90d30c4abcc508a42a8a25e96c65032e7",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2006-EB-3.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26011010_229_12032026_20252669_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-04"
     },
     {
-      "id": "1b8ad8277574762e8a2ae5d42f758cdbe83d2e908b27246d0d4cf0f6e546f31f",
-      "case_name_or_title": "Eric Pasquotto",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "d6a1bb881b8528f93fef28e358da7158b579001d04f4f293aab516cdd333d909",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2006-EB-1.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/21012021_229_12032026_17255125_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-04"
     },
     {
-      "id": "a2189331acb49790d4316282923b505d4358534896476c701624d6ba9b135978",
-      "case_name_or_title": "Virginia Sanchez",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "1e701de32d94f6fe1c435d71c18f261fbdf3bd9529a80299e695ac6c1318de7e",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-8.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26002529_229_12032026_10015211_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-04"
     },
     {
-      "id": "410cfdc275d02faf86ad90b7d27aba15d597ff873ac766f4dda1507477b407bd",
-      "case_name_or_title": "Jack C. Strong",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "492fb5792f444fa3c039445121aa266de5d8cc01393daedd30dad6dec6acb4e9",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-7.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/25004494_229_12042026_17583184_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-05"
     },
     {
-      "id": "3f6e67da69974d256a5575177548e74bea243115ed3e7025666782659f32c7b2",
-      "case_name_or_title": "Lisa Simmons",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "30d94a08d1a5efce289997bff815975d810adff713835fb83a967205405ad85a",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-6.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/18003523_229_12042026_14501079_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-05"
     },
     {
-      "id": "dae5260a946b98202e1a2e8a342274dbbf0cf6ee179583f4e13719e5196197ee",
-      "case_name_or_title": "Danny Nabors",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "cf66e77cec604cfaace96b8069db21f35a59c31afd2b64f183abd6c316722702",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-5.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26001572_229_12042026_14231537_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-05"
     },
     {
-      "id": "f83ca7894d7f90f6269139f092dd85c48a57a415dc03c46b6f8df9df6e75aae3",
-      "case_name_or_title": "Marlene Escobedo,",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "cbd3176f5624e6aca891597d09ae51fe119073e9e77e34c947b68669fb8020c8",
+      "case_name_or_title": "Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-4.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/25024695_229_11302026_15095695_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-01"
     },
     {
-      "id": "37da93a5581c7ebc091624cc551fb3701b2701201b704c2b5318fcb1f4c76b3c",
-      "case_name_or_title": "Terry Martinez",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
+      "id": "63ec06272673af56f40f763553c73706a33b5524b92a6f393cacb73ab8737b1a",
+      "case_name_or_title": "Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
       "decision_type": "administrative",
       "decision_date": null,
       "publication_date": null,
       "topics": [
         "Needs Editorial Classification"
       ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-3.pdf",
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/25015892_229_12032026_16192262_i.pdf",
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "c5195dfbeb3178f4764bb2497679f8ffc2570702588edf10457ef0314c56b3db",
-      "case_name_or_title": "Brice Sandhagen",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "1ec4fb7f298aef401bd75e4009573523fb691356f62ebfd2c2ad24a1200fd545",
-      "case_name_or_title": "Marilyn Simi",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2005-EB-2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "8cdfb68b71d3fae5a0b4bdc634f22abdf6314b3ec880677549d9a8fc257b64c4",
-      "case_name_or_title": "Michael A. Willette",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB-9.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "74e85bc9ec8f7048d16a4d58cacb76570783f1770ffd888804aab425545c8968",
-      "case_name_or_title": "Myron Abney",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB-8.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "1cfa7275a6db826e9de24cc6d5ecf4f80866843b9e554511103be075aa02f8e1",
-      "case_name_or_title": "Brice Sandhagen",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB-7.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "dcd933282b323594c208f0bdada1c78672cbebf5ce4f9d6dc71a7b480991c2bc",
-      "case_name_or_title": "Michael A. Willette",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB-6.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "3d756eaccadd2b5f409345ec6c5d0993738682ca463abed95759926f93d5e0d1",
-      "case_name_or_title": "Jenelle Scheftner",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB-5.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "8ae2980ebdaffe15bee257427c6641cff8a5c5ff9ac2034eb669f1093c37e619",
-      "case_name_or_title": "James L. Leinon",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB-4.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "53ef6caddafc3831e2a6cce2fea2f15ec8450fd839fc8302153e4f4904871e69",
-      "case_name_or_title": "Jose L. Martinez",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-EB3.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "e7dda2054636d403372c79626e1dbfb55ab24f34e859bdb9bf08d9321d19dd56",
-      "case_name_or_title": "Jeannie Karaiskos",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-eb2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "1813f29685bf58b34aeaef6b6229d9993adbdf186d76a26998b9472462d7fc6d",
-      "case_name_or_title": "Daniel Milbauer",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2004-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "fcf3c6eda4e12cfaf94817cc33f4e76874bce50cbfbcc455740346d44b50545d",
-      "case_name_or_title": "Daniel Milbauer",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2003-eb5.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "9d788a4a1ec67896d47891dba959eb1f2eaf1f8dde7bc344c648063c3d11b678",
-      "case_name_or_title": "Walter Faust",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2003-eb4.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "d6003999e840c6ddbbb1f67ac53dc3ce39c27cdba80e53c3839b3a65f522b87a",
-      "case_name_or_title": "Clarence A. Pebworth",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2003-eb3.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "98073ca8088bd8764a04de51776818e2cd740435f1aa0199c063e188599edfb4",
-      "case_name_or_title": "Victoria Gomez",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2003-eb2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "4874ac50df1ffd8ff300755926dfd31ebe10be8210244540891375bedaa8201f",
-      "case_name_or_title": "Mark Miceli , et al.,",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2003-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "4d454dc31ab4c7657bb803902b5462721937d57983f56603383a0f673ab754bd",
-      "case_name_or_title": "Scott Kunz",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2000-eb10.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "6ab37ecf8c34c75ab3e505f9537cc2259ce195049443c211dce6d080f5d0744a",
-      "case_name_or_title": "Cheryl Coldiron",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb9.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "14aa93e0115ce7c47f3c993d5c106877602e5b89ed4b582df5f24e8d47f41635",
-      "case_name_or_title": "Juan A. Rivera",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb8.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "150597d412f0608b67b61458227141cd06696eb8ef469a3472dce98c8f41b9c4",
-      "case_name_or_title": "Jeannie Karaiskos vs. Metagenics, Inc. and",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb7.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "34e22f6873fbb5f0a6607b98368bd111c1c5864b54605e2b6b23fae290070077",
-      "case_name_or_title": "Lester Hershman",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb6.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "2995f6ad13eaafc8036b18fa326c794d514c8be7703cb37052f21c3af276691a",
-      "case_name_or_title": "Alonso Navarro",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb5.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "f998e9ada0a7ac7b099f06bf25ed04dcf4be4ee9f72cec960540cedc8805bb13",
-      "case_name_or_title": "Cheryl Coldiron",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb4.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "4942bbe2252554ec6a078006797d38a4c926aa9f05df99d0f88b941b261da43a",
-      "case_name_or_title": "James McDuffie",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb3.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "3d325a3740e8070c757924011a37b8c2c1b758192f055d93a0bee32481f35b7c",
-      "case_name_or_title": "Alonso Navarro",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "485d6696588bfd8bec6faa8a14c104bd86026298f814737921a83ea0a004a447",
-      "case_name_or_title": "Maria Yolanda Jimenez",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2002-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "6de3864d0cad5415838d3933cbb07788374f99043cbb54c0f191d78e5aaa7ecc",
-      "case_name_or_title": "Wahby Kamel",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb7.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "df691f8fc0aa445bcae4329e183ca5b8c9793985731c4a994fd80cd7af06119b",
-      "case_name_or_title": "Fred T. Hines",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb6.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "b9b7660404bb4d8b81be364897def20bfd7a2a7f9977051cfc18a90eed80bbfc",
-      "case_name_or_title": "Maxine Hamilton",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb5.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "942aae919936e801f33807439089413566e58d5e655185271c53ad861a428585",
-      "case_name_or_title": "Julie Garcia",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb4.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "5a5a8e91a52163ff7af8f3708876898df6cf77f17625545dd0e942a7ddb408f1",
-      "case_name_or_title": "William Wagner",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb3.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "0ca55aa3e1aa3c1acc147df22892c89437b568f4978c198cecd21ff6effb86a7",
-      "case_name_or_title": "Julie Garcia",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "57d45c1e1e5a97a55ec3d1fb880e641c65a8f55d42662be456d166b01024aaa0",
-      "case_name_or_title": "Rick Rolda",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2001-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "b800ff3b94f4e7f1eb80b206bb025ff24c160332dd8094873aff9e0ee02f5d7a",
-      "case_name_or_title": "Mary Davis",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2000-eb2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "6438e97d2a6ab95c22d953f18abdc09891984707edca19f4d6edde807aa85f25",
-      "case_name_or_title": "Farris",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/2000-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "edb6d36bcc44efcbb85e074090a670bdb4b3fdd3d23ee5e7b421f0873762e565",
-      "case_name_or_title": "Phillips",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/1998-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "e2374ac161c3b94f6fad91ddc8b9d0cc83c5009b619e9ee9ccf372089e736c95",
-      "case_name_or_title": "Ford",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/1997-eb1.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "f6830b38592f5cd9c7ab126d74b17c1d91c68d45a10316913f0465e06161da82",
-      "case_name_or_title": "Ford",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/1997-eb2.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
-    },
-    {
-      "id": "7a58c44049734adc9ecf8b75bb4043761ede2f89083ad0c9dcbbf25ec53b6929",
-      "case_name_or_title": "Jones",
-      "jurisdiction": "California",
-      "court_or_agency": "Workers' Compensation Appeals Board — En Banc Decisions",
-      "decision_type": "administrative",
-      "decision_date": null,
-      "publication_date": null,
-      "topics": [
-        "Needs Editorial Classification"
-      ],
-      "source_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
-      "decision_url": "https://www.dir.ca.gov/WCAB/1997-eb3.pdf",
-      "review_status": "pending_editorial_verification",
-      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
-      "discovered_on": "2026-12-07"
+      "discovered_on": "2026-12-04"
     }
   ]
 }
