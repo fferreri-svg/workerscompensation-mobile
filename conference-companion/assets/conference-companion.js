@@ -18,7 +18,7 @@
   const confName = (id) => state.records.find(r => String(r.id) === String(id))?.title || 'General';
   const nav = [
     ['overview','Overview','⌂'],['conference','Conferences','▦'],['session','Session notes','▤'],
-    ['contact','Contacts','◎'],['exhibitor','Exhibitors','▣'],['task','Follow-ups','✓'],['idea','Ideas','✦']
+    ['contact','Contacts','◎'],['exhibitor','Exhibitors','▣'],['task','Follow-ups','✓'],['idea','Ideas','✦'],['export','Export','⇩']
   ];
   function notice() { return state.notice ? '<div class="wccc-notice" role="status">'+esc(state.notice)+'</div>' : ''; }
   function header() {
