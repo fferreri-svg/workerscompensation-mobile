@@ -9,6 +9,7 @@ on:
       - feature/conference-companion-text-only
       - fix/conference-companion-plugin-zip-structure
       - fix/conference-companion-root-zip-layout
+      - conference-companion-no-login
     paths:
       - "conference-companion/**"
       - ".github/workflows/package-conference-companion.yml"

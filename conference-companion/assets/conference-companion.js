@@ -1,18 +1,23 @@
 (() => {
   const root = document.getElementById('wc-conference-companion');
-  if (!root || !window.WCCC_CONFIG) return;
-  const cfg = window.WCCC_CONFIG;
+  if (!root) return;
+  const STORAGE_KEY = 'wccc_conference_companion_records_v1';
   const state = { records: [], tab: 'overview', busy: false, notice: '', filter: '' };
+  function saveLocal() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state.records)); return true; }
+    catch (err) { state.notice = 'Your browser could not save this change. Check available storage and try again.'; return false; }
+  }
+  function loadLocal() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      state.records = Array.isArray(saved) ? saved : [];
+    } catch (err) { state.records = []; state.notice = 'Saved browser data could not be read. Your existing data has not been overwritten.'; }
+    state.records.sort((a,b)=>new Date(b.created)-new Date(a.created));
+  }
   const labels = { conference: 'Conferences', session: 'Session notes', contact: 'Contacts', exhibitor: 'Exhibitors', task: 'Follow-ups', idea: 'Ideas' };
   const icons = { conference: '▦', session: '▤', contact: '◎', exhibitor: '▣', task: '✓', idea: '✦' };
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt = (s) => { if (!s) return ''; const d = new Date(s); return isNaN(d) ? esc(s) : d.toLocaleDateString(); };
-  const api = async (url, options={}) => {
-    const res = await fetch(url, { credentials:'same-origin', ...options, headers: { 'X-WP-Nonce':cfg.nonce, ...(options.headers||{}) } });
-    const data = await res.json().catch(()=>({}));
-    if (!res.ok) throw new Error(data.message || 'Something went wrong. Please try again.');
-    return data;
-  };
   const all = (kind) => state.records.filter(r => !kind || r.kind === kind);
   const count = (kind) => all(kind).length;
   const nav = [
@@ -21,7 +26,7 @@
   ];
   function notice() { return state.notice ? '<div class="wccc-notice" role="status">'+esc(state.notice)+'</div>' : ''; }
   function header() {
-    return '<header class="wccc-header"><div class="wccc-brand"><span class="wccc-mark">W</span><div><b>WorkersCompensation.com</b><small>CONFERENCE COMPANION</small></div></div><div class="wccc-user">Hello, '+esc(cfg.userName)+'</div></header>';
+    return '<header class="wccc-header"><div class="wccc-brand"><span class="wccc-mark">W</span><div><b>WorkersCompensation.com</b><small>CONFERENCE COMPANION</small></div></div><div class="wccc-user">Your personal conference workspace</div></header>';
   }
   function navHtml() {
     return '<nav class="wccc-nav" aria-label="Conference tools">'+nav.map(([id,label,icon])=>'<button data-tab="'+id+'" class="'+(state.tab===id?'active':'')+'"><span>'+icon+'</span>'+label+'</button>').join('')+'</nav>';
@@ -42,15 +47,15 @@
   }
   function listPage(kind) {
     const items = all(kind);
-    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">YOUR WORKSPACE</span><h1>'+labels[kind]+'</h1><p class="wccc-subtitle">Your records are private to your account.</p></div><button class="wccc-button" data-new="'+kind+'">+ Add '+(kind==='session'?'session':kind==='contact'?'contact':kind==='exhibitor'?'exhibitor':kind==='task'?'task':kind)+'</button></div>'+
-      (items.length?'<div class="wccc-records">'+items.map(card).join('')+'</div>':'<div class="wccc-empty"><b>No '+labels[kind].toLowerCase()+' yet.</b><p>Add your first record and it will be saved to your account.</p><button class="wccc-button" data-new="'+kind+'">Add '+labels[kind].toLowerCase().replace(/s$/,'')+'</button></div>');
+    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">YOUR WORKSPACE</span><h1>'+labels[kind]+'</h1><p class="wccc-subtitle">Your records are saved in this browser.</p></div><button class="wccc-button" data-new="'+kind+'">+ Add '+(kind==='session'?'session':kind==='contact'?'contact':kind==='exhibitor'?'exhibitor':kind==='task'?'task':kind)+'</button></div>'+
+      (items.length?'<div class="wccc-records">'+items.map(card).join('')+'</div>':'<div class="wccc-empty"><b>No '+labels[kind].toLowerCase()+' yet.</b><p>Add your first record and it will be saved in this browser.</p><button class="wccc-button" data-new="'+kind+'">Add '+labels[kind].toLowerCase().replace(/s$/,'')+'</button></div>');
   }
   function render() {
     const content = state.tab==='overview'?overview():state.tab==='export'?exportPage():listPage(state.tab);
-    root.innerHTML = header()+'<div class="wccc-shell">'+navHtml()+'<main class="wccc-main">'+notice()+content+'</main></div><footer class="wccc-footer">A free professional tool from <b>WorkersCompensation.com</b></footer>';
+    root.innerHTML = header()+'<div class="wccc-shell">'+navHtml()+'<main class="wccc-main">'+notice()+content+'</main></div><footer class="wccc-footer">A free professional tool from <b>WorkersCompensation.com</b> · Saved only in this browser — export a backup before switching devices</footer>';
   }
   function exportPage() {
-    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Export your conference data</h1><p class="wccc-subtitle">Download a backup of your saved workspace.</p></div></div><div class="wccc-export"><h3>Your records, in one file</h3><p>Export includes text-based conference details, session notes, contact details, exhibitor visits, ideas and follow-up tasks. No photos or image files are stored by Conference Companion.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button></div>';
+    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Backup and restore</h1><p class="wccc-subtitle">Move your workspace between browsers or devices.</p></div></div><div class="wccc-export"><h3>Download a backup</h3><p>Export includes conferences, session notes, contacts, exhibitors, ideas and follow-up tasks.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button><hr><h3>Restore a backup</h3><p>Choose a Conference Companion JSON backup. Restoring replaces the records currently saved in this browser.</p><label class="wccc-field"><span>Select backup file</span><input type="file" id="wccc-import-file" accept=".json,application/json"></label><button class="wccc-button" id="wccc-import" disabled>Restore backup</button></div>';
   }
   function form(kind) {
     const fields = {
@@ -72,13 +77,9 @@
       return '<label class="wccc-field"><span>'+label+(required?' *':'')+'</span>'+control+'</label>';
     }).join('');
     return '<div class="wccc-modal-backdrop" data-close><section class="wccc-modal" role="dialog" aria-modal="true" aria-labelledby="wccc-form-title"><div class="wccc-modal-head"><div><span class="wccc-eyebrow">ADD TO YOUR WORKSPACE</span><h2 id="wccc-form-title">New '+(labels[kind]||kind).replace(/s$/,'')+'</h2></div><button type="button" class="wccc-close" data-close aria-label="Close">×</button></div><form id="wccc-record-form" data-kind="'+kind+'">'+fieldHtml+
-      '<div class="wccc-form-actions"><button type="button" class="wccc-button wccc-button-light" data-close>Cancel</button><button class="wccc-button" type="submit">Save to my workspace</button></div></form></section></div>';
+      '<div class="wccc-form-actions"><button type="button" class="wccc-button wccc-button-light" data-close>Cancel</button><button class="wccc-button" type="submit">Save to this browser</button></div></form></section></div>';
   }
-  async function refresh() {
-    state.records = await api(cfg.apiRoot);
-    state.records.sort((a,b)=>new Date(b.created)-new Date(a.created));
-    render();
-  }
+  function refresh() { loadLocal(); render(); }
   function openForm(kind) {
     root.insertAdjacentHTML('beforeend',form(kind));
     const modal=root.querySelector('.wccc-modal-backdrop');
@@ -91,16 +92,36 @@
         for (const [k,v] of fd.entries()) data[k]=v;
         data.followUp=formEl.querySelector('[name=followUp]')?.checked||false;
         const title=String(data.title||'').trim(); delete data.title;
-        await api(cfg.apiRoot,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,title,data})});
-        modal.remove(); state.notice='Saved to your private workspace.'; await refresh(); setTimeout(()=>{state.notice='';render();},2800);
-      } catch(err){ alert(err.message); btn.disabled=false; btn.textContent='Save to my workspace'; }
+        const record = { id: 'local-' + Date.now() + '-' + Math.random().toString(36).slice(2,8), kind, title, data, created: new Date().toISOString() };
+        state.records.unshift(record);
+        if (!saveLocal()) { state.records.shift(); throw new Error(state.notice); }
+        modal.remove(); state.notice='Saved on this device.'; render();
+      } catch(err){ alert(err.message); btn.disabled=false; btn.textContent='Save to this browser'; }
     });
   }
   root.addEventListener('click',async e=>{
     const tab=e.target.closest('[data-tab]'); if(tab){state.tab=tab.dataset.tab;state.notice='';render();return;}
     const add=e.target.closest('[data-new]'); if(add){openForm(add.dataset.new);return;}
-    const del=e.target.closest('[data-delete]'); if(del){if(!confirm('Delete this record? This cannot be undone.'))return;try{await api(cfg.apiRoot+'/'+del.dataset.delete,{method:'DELETE'});state.notice='Record deleted.';await refresh();}catch(err){alert(err.message);}return;}
+    const del=e.target.closest('[data-delete]'); if(del){if(!confirm('Delete this record? This cannot be undone.'))return;try{const previous=state.records;state.records=previous.filter(r=>String(r.id)!==String(del.dataset.delete));if(!saveLocal()){state.records=previous;alert(state.notice);return;}state.notice='Record deleted from this browser.';render();}catch(err){alert(err.message);}return;}
     if(e.target.id==='wccc-export'){const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),records:state.records},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='conference-companion-backup.json';a.click();URL.revokeObjectURL(a.href);}
+    if(e.target.id==='wccc-import'){
+      const picker=root.querySelector('#wccc-import-file'),file=picker?.files?.[0];if(!file){alert('Choose a backup file first.');return;}
+      try{
+        const backup=JSON.parse(await file.text());
+        if(!Array.isArray(backup.records))throw new Error('This file is not a Conference Companion backup.');
+        const valid=backup.records.every(r=>r&&['conference','session','contact','exhibitor','task','idea'].includes(r.kind)&&typeof r.title==='string'&&r.data&&typeof r.data==='object');
+        if(!valid)throw new Error('The backup contains records this version cannot restore.');
+        if(!confirm('Restore '+backup.records.length+' records? This will replace the records currently saved in this browser.'))return;
+        const imported=backup.records.map((r,i)=>({...r,id:r.id||('restored-'+Date.now()+'-'+i),created:r.created||new Date().toISOString()}));
+        const previous=state.records;state.records=imported;
+        if(!saveLocal()){state.records=previous;throw new Error(state.notice);}
+        state.notice='Backup restored successfully.';state.tab='overview';render();
+      }catch(err){alert(err.message||'Unable to restore this backup.');}
+      finally{if(picker)picker.value='';}
+    }
   });
-  refresh().catch(err=>{root.innerHTML=header()+'<div class="wccc-error">Unable to load your workspace: '+esc(err.message)+'</div>';});
+  root.addEventListener('change',e=>{
+    if(e.target.id==='wccc-import-file'){const btn=root.querySelector('#wccc-import');if(btn)btn.disabled=!e.target.files?.length;}
+  });
+  refresh();
 })();
