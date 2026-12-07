@@ -15,7 +15,6 @@
   };
   const all = (kind) => state.records.filter(r => !kind || r.kind === kind);
   const count = (kind) => all(kind).length;
-  const confName = (id) => state.records.find(r => String(r.id) === String(id))?.title || 'General';
   const nav = [
     ['overview','Overview','⌂'],['conference','Conferences','▦'],['session','Session notes','▤'],
     ['contact','Contacts','◎'],['exhibitor','Exhibitors','▣'],['task','Follow-ups','✓'],['idea','Ideas','✦'],['export','Export','⇩']
@@ -30,15 +29,14 @@
   function card(r) {
     const d = r.data || {};
     const detail = d.person ? d.person : (d.speaker || d.company || d.due || d.date || '');
-    const image = d.imageUrl ? '<img class="wccc-thumb" src="'+esc(d.imageUrl)+'" alt="Attachment">' : '';
-    return '<article class="wccc-record">'+image+'<div class="wccc-record-main"><div class="wccc-record-top"><span class="wccc-pill">'+esc(labels[r.kind] || r.kind)+'</span><time>'+fmt(r.created)+'</time></div><h3>'+esc(r.title)+'</h3>'+(detail?'<p>'+esc(detail)+'</p>':'')+(d.notes?'<p class="wccc-snippet">'+esc(d.notes)+'</p>':'')+(d.email?'<p>'+esc(d.email)+'</p>':'')+(d.status?'<small class="wccc-status">'+esc(d.status)+'</small>':'')+'</div><button class="wccc-delete" data-delete="'+r.id+'" aria-label="Delete '+esc(r.title)+'" title="Delete">×</button></article>';
+    return '<article class="wccc-record"><div class="wccc-record-main"><div class="wccc-record-top"><span class="wccc-pill">'+esc(labels[r.kind] || r.kind)+'</span><time>'+fmt(r.created)+'</time></div><h3>'+esc(r.title)+'</h3>'+(detail?'<p>'+esc(detail)+'</p>':'')+(d.notes?'<p class="wccc-snippet">'+esc(d.notes)+'</p>':'')+(d.email?'<p>'+esc(d.email)+'</p>':'')+(d.status?'<small class="wccc-status">'+esc(d.status)+'</small>':'')+'</div><button class="wccc-delete" data-delete="'+r.id+'" aria-label="Delete '+esc(r.title)+'" title="Delete">×</button></article>';
   }
   function overview() {
     const recent = state.records.slice(0,5);
     return '<section class="wccc-welcome"><div><span class="wccc-eyebrow">YOUR CONFERENCE WORKSPACE</span><h1>Make every conference count.</h1><p>Keep what you learn, who you meet and what happens next — all in one place.</p></div><div class="wccc-welcome-icon">✦</div></section>'+
       '<div class="wccc-stats">'+[['conference','Conferences'],['session','Sessions'],['contact','Contacts'],['exhibitor','Exhibitors'],['task','Follow-ups']].map(([k,l])=>'<div class="wccc-stat"><strong>'+count(k)+'</strong><span>'+l+'</span></div>').join('')+'</div>'+
       '<div class="wccc-section-head"><div><span class="wccc-eyebrow">GET ORGANIZED</span><h2>What would you like to capture?</h2></div></div>'+
-      '<div class="wccc-quick">'+[['conference','New conference','Set up your event'],['session','Session notes','Capture takeaways and slides'],['contact','New contact','Remember someone you met'],['exhibitor','Exhibitor visit','Track a booth or vendor'],['task','Follow-up task','Turn a conversation into action'],['idea','Save an idea','Keep a thought for later']].map(([k,t,s])=>'<button class="wccc-quick-card" data-new="'+k+'"><span class="wccc-quick-icon">'+icons[k]+'</span><b>'+t+'</b><small>'+s+'</small><span class="wccc-plus">+</span></button>').join('')+'</div>'+
+      '<div class="wccc-quick">'+[['conference','New conference','Set up your event'],['session','Session notes','Capture takeaways and key points'],['contact','New contact','Remember someone you met'],['exhibitor','Exhibitor visit','Track a booth or vendor'],['task','Follow-up task','Turn a conversation into action'],['idea','Save an idea','Keep a thought for later']].map(([k,t,s])=>'<button class="wccc-quick-card" data-new="'+k+'"><span class="wccc-quick-icon">'+icons[k]+'</span><b>'+t+'</b><small>'+s+'</small><span class="wccc-plus">+</span></button>').join('')+'</div>'+
       '<div class="wccc-section-head"><div><span class="wccc-eyebrow">RECENT ACTIVITY</span><h2>Your latest records</h2></div></div>'+
       (recent.length?'<div class="wccc-records">'+recent.map(card).join('')+'</div>':'<div class="wccc-empty"><b>Your workspace is ready.</b><p>Create your first conference to get started.</p><button class="wccc-button" data-new="conference">Create a conference</button></div>');
   }
@@ -52,7 +50,7 @@
     root.innerHTML = header()+'<div class="wccc-shell">'+navHtml()+'<main class="wccc-main">'+notice()+content+'</main></div><footer class="wccc-footer">A free professional tool from <b>WorkersCompensation.com</b></footer>';
   }
   function exportPage() {
-    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Export your conference data</h1><p class="wccc-subtitle">Download a backup of your saved workspace.</p></div></div><div class="wccc-export"><h3>Your records, in one file</h3><p>Export includes conference details, notes, contact details, exhibitor visits and follow-up tasks. Uploaded images remain in your WordPress Media Library.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button></div>';
+    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Export your conference data</h1><p class="wccc-subtitle">Download a backup of your saved workspace.</p></div></div><div class="wccc-export"><h3>Your records, in one file</h3><p>Export includes text-based conference details, session notes, contact details, exhibitor visits, ideas and follow-up tasks. No photos or image files are stored by Conference Companion.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button></div>';
   }
   function form(kind) {
     const fields = {
@@ -74,13 +72,7 @@
       return '<label class="wccc-field"><span>'+label+(required?' *':'')+'</span>'+control+'</label>';
     }).join('');
     return '<div class="wccc-modal-backdrop" data-close><section class="wccc-modal" role="dialog" aria-modal="true" aria-labelledby="wccc-form-title"><div class="wccc-modal-head"><div><span class="wccc-eyebrow">ADD TO YOUR WORKSPACE</span><h2 id="wccc-form-title">New '+(labels[kind]||kind).replace(/s$/,'')+'</h2></div><button type="button" class="wccc-close" data-close aria-label="Close">×</button></div><form id="wccc-record-form" data-kind="'+kind+'">'+fieldHtml+
-      (kind==='session'||kind==='contact'||kind==='exhibitor'?'<label class="wccc-field"><span>Attach a photo or document</span><input name="attachment" type="file" accept="image/*,.pdf" capture="environment"><small>For example, a presentation slide or business card. The file is stored in your WordPress account media library.</small></label>':'')+
       '<div class="wccc-form-actions"><button type="button" class="wccc-button wccc-button-light" data-close>Cancel</button><button class="wccc-button" type="submit">Save to my workspace</button></div></form></section></div>';
-  }
-  async function upload(file) {
-    const form = new FormData(); form.append('file',file);
-    const item = await api(cfg.mediaRoot,{method:'POST',body:form});
-    return { id:item.id, url:item.source_url, name:item.title?.rendered || file.name };
   }
   async function refresh() {
     state.records = await api(cfg.apiRoot);
@@ -96,10 +88,8 @@
       e.preventDefault(); const btn=formEl.querySelector('[type=submit]'); btn.disabled=true; btn.textContent='Saving…';
       try {
         const fd=new FormData(formEl), data={};
-        for (const [k,v] of fd.entries()) if(k!=='attachment') data[k]=v;
+        for (const [k,v] of fd.entries()) data[k]=v;
         data.followUp=formEl.querySelector('[name=followUp]')?.checked||false;
-        const file=formEl.querySelector('[name=attachment]')?.files?.[0];
-        if(file){ if(file.size>cfg.maxUpload) throw new Error('That file is larger than the WordPress upload limit.'); data.attachment=await upload(file); data.imageUrl=data.attachment.url; }
         const title=String(data.title||'').trim(); delete data.title;
         await api(cfg.apiRoot,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind,title,data})});
         modal.remove(); state.notice='Saved to your private workspace.'; await refresh(); setTimeout(()=>{state.notice='';render();},2800);
