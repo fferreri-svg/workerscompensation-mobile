@@ -55,7 +55,7 @@
     root.innerHTML = header()+'<div class="wccc-shell">'+navHtml()+'<main class="wccc-main">'+notice()+content+'</main></div><footer class="wccc-footer">A free professional tool from <b>WorkersCompensation.com</b> · Saved only in this browser — export a backup before switching devices</footer>';
   }
   function exportPage() {
-    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Export your conference data</h1><p class="wccc-subtitle">Download a backup of the information saved in this browser.</p></div></div><div class="wccc-export"><h3>Your information, in one file</h3><p>Export includes text-based conference details, session notes, contact details, exhibitor visits, ideas and follow-up tasks. No photos or image files are stored by Conference Companion.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button></div>';
+    return '<div class="wccc-section-head"><div><span class="wccc-eyebrow">TAKE IT WITH YOU</span><h1>Backup and restore</h1><p class="wccc-subtitle">Move your workspace between browsers or devices.</p></div></div><div class="wccc-export"><h3>Download a backup</h3><p>Export includes conferences, session notes, contacts, exhibitors, ideas and follow-up tasks.</p><button class="wccc-button" id="wccc-export">Download JSON backup</button><hr><h3>Restore a backup</h3><p>Choose a Conference Companion JSON backup. Restoring replaces the records currently saved in this browser.</p><label class="wccc-field"><span>Select backup file</span><input type="file" id="wccc-import-file" accept=".json,application/json"></label><button class="wccc-button" id="wccc-import" disabled>Restore backup</button></div>';
   }
   function form(kind) {
     const fields = {
@@ -104,6 +104,25 @@
     const add=e.target.closest('[data-new]'); if(add){openForm(add.dataset.new);return;}
     const del=e.target.closest('[data-delete]'); if(del){if(!confirm('Delete this record? This cannot be undone.'))return;try{const previous=state.records;state.records=previous.filter(r=>String(r.id)!==String(del.dataset.delete));if(!saveLocal()){state.records=previous;alert(state.notice);return;}state.notice='Record deleted from this browser.';render();}catch(err){alert(err.message);}return;}
     if(e.target.id==='wccc-export'){const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),records:state.records},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='conference-companion-backup.json';a.click();URL.revokeObjectURL(a.href);}
+    if(e.target.id==='wccc-import'){const picker=root.querySelector('#wccc-import-file');if(picker?.files?.[0]) picker.dispatchEvent(new Event('change',{bubbles:true}));}
+  });
+  root.addEventListener('change',async e=>{
+    if(e.target.id!=='wccc-import-file'||!e.target.files?.[0])return;
+    try{
+      const backup=JSON.parse(await e.target.files[0].text());
+      if(!Array.isArray(backup.records))throw new Error('This file is not a Conference Companion backup.');
+      const valid=backup.records.every(r=>r&&['conference','session','contact','exhibitor','task','idea'].includes(r.kind)&&typeof r.title==='string'&&r.data&&typeof r.data==='object');
+      if(!valid)throw new Error('The backup contains records this version cannot restore.');
+      if(!confirm('Restore '+backup.records.length+' records? This will replace the records currently saved in this browser.'))return;
+      const imported=backup.records.map((r,i)=>({...r,id:r.id||('restored-'+Date.now()+'-'+i),created:r.created||new Date().toISOString()}));
+      const previous=state.records;state.records=imported;
+      if(!saveLocal()){state.records=previous;throw new Error(state.notice);}
+      state.notice='Backup restored successfully.';state.tab='overview';render();
+    }catch(err){alert(err.message||'Unable to restore this backup.');}
+    finally{e.target.value='';}
+  });
+  root.addEventListener('change',e=>{
+    if(e.target.id==='wccc-import-file'){const btn=root.querySelector('#wccc-import');if(btn)btn.disabled=!e.target.files?.length;}
   });
   refresh();
 })();
