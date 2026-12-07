@@ -5,7 +5,7 @@ on:
   push:
     branches:
       - main
-    - feature/conference-companion-wordpress
+      - feature/conference-companion-wordpress
     paths:
       - "conference-companion/**"
       - ".github/workflows/package-conference-companion.yml"
