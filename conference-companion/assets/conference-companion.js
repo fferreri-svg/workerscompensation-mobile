@@ -104,22 +104,21 @@
     const add=e.target.closest('[data-new]'); if(add){openForm(add.dataset.new);return;}
     const del=e.target.closest('[data-delete]'); if(del){if(!confirm('Delete this record? This cannot be undone.'))return;try{const previous=state.records;state.records=previous.filter(r=>String(r.id)!==String(del.dataset.delete));if(!saveLocal()){state.records=previous;alert(state.notice);return;}state.notice='Record deleted from this browser.';render();}catch(err){alert(err.message);}return;}
     if(e.target.id==='wccc-export'){const blob=new Blob([JSON.stringify({exportedAt:new Date().toISOString(),records:state.records},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='conference-companion-backup.json';a.click();URL.revokeObjectURL(a.href);}
-    if(e.target.id==='wccc-import'){const picker=root.querySelector('#wccc-import-file');if(picker?.files?.[0]) picker.dispatchEvent(new Event('change',{bubbles:true}));}
-  });
-  root.addEventListener('change',async e=>{
-    if(e.target.id!=='wccc-import-file'||!e.target.files?.[0])return;
-    try{
-      const backup=JSON.parse(await e.target.files[0].text());
-      if(!Array.isArray(backup.records))throw new Error('This file is not a Conference Companion backup.');
-      const valid=backup.records.every(r=>r&&['conference','session','contact','exhibitor','task','idea'].includes(r.kind)&&typeof r.title==='string'&&r.data&&typeof r.data==='object');
-      if(!valid)throw new Error('The backup contains records this version cannot restore.');
-      if(!confirm('Restore '+backup.records.length+' records? This will replace the records currently saved in this browser.'))return;
-      const imported=backup.records.map((r,i)=>({...r,id:r.id||('restored-'+Date.now()+'-'+i),created:r.created||new Date().toISOString()}));
-      const previous=state.records;state.records=imported;
-      if(!saveLocal()){state.records=previous;throw new Error(state.notice);}
-      state.notice='Backup restored successfully.';state.tab='overview';render();
-    }catch(err){alert(err.message||'Unable to restore this backup.');}
-    finally{e.target.value='';}
+    if(e.target.id==='wccc-import'){
+      const picker=root.querySelector('#wccc-import-file'),file=picker?.files?.[0];if(!file){alert('Choose a backup file first.');return;}
+      try{
+        const backup=JSON.parse(await file.text());
+        if(!Array.isArray(backup.records))throw new Error('This file is not a Conference Companion backup.');
+        const valid=backup.records.every(r=>r&&['conference','session','contact','exhibitor','task','idea'].includes(r.kind)&&typeof r.title==='string'&&r.data&&typeof r.data==='object');
+        if(!valid)throw new Error('The backup contains records this version cannot restore.');
+        if(!confirm('Restore '+backup.records.length+' records? This will replace the records currently saved in this browser.'))return;
+        const imported=backup.records.map((r,i)=>({...r,id:r.id||('restored-'+Date.now()+'-'+i),created:r.created||new Date().toISOString()}));
+        const previous=state.records;state.records=imported;
+        if(!saveLocal()){state.records=previous;throw new Error(state.notice);}
+        state.notice='Backup restored successfully.';state.tab='overview';render();
+      }catch(err){alert(err.message||'Unable to restore this backup.');}
+      finally{if(picker)picker.value='';}
+    }
   });
   root.addEventListener('change',e=>{
     if(e.target.id==='wccc-import-file'){const btn=root.querySelector('#wccc-import');if(btn)btn.disabled=!e.target.files?.length;}
