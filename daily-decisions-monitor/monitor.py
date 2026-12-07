@@ -118,7 +118,7 @@ def candidate_links(source, html):
         results = []
         for row in rows.rows:
             row_text = " ".join(" ".join(row["text"]).split())
-            match = re.search(r"\\b(\\d{1,2}/\\d{1,2}/\\d{4})\\b", row_text)
+            match = re.search(r"\b(\d{1,2}/\d{1,2}/\d{4})\b", row_text)
             decision_date = None
             if match:
                 try:
