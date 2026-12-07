@@ -27,13 +27,15 @@ jobs:
         run: PYTHONPATH=daily-decisions-monitor python -m unittest discover -s daily-decisions-monitor/tests -v
       - name: Run source monitor
         run: python daily-decisions-monitor/monitor.py
-      - name: Commit report and monitoring state
+      - name: Build searchable dashboard catalog
+        run: python daily-decisions-monitor/build_catalog.py
+      - name: Commit report, catalog, and monitoring state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily-decisions-monitor/data/seen.json daily-decisions-monitor/reports/
+          git add daily-decisions-monitor/data/seen.json daily-decisions-monitor/reports/ daily-decisions-dashboard/catalog.json
           if ! git diff --cached --quiet; then
-            git commit -m "Publish daily workers compensation decisions monitoring report"
+            git commit -m "Publish daily decisions report and dashboard catalog"
             git push
           else
             echo "No report or state changes to commit."

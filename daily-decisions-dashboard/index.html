@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WorkersCompensation.com Daily Decisions — searchable workers' compensation decision discovery pilot.">
+<title>Daily Decisions | WorkersCompensation.com</title>
+<style>
+:root{--navy:#153B68;--navy-dark:#0E2B4D;--gold:#D5A52A;--red:#B52B32;--ink:#172536;--muted:#667487;--line:#E4E9EF;--paper:#F4F7FA;--white:#fff;--pale-gold:#FFF7E4;--pale-blue:#EAF1F8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}
+a{color:var(--navy);font-weight:700}.top{background:var(--navy-dark);color:white;padding:18px max(22px,calc((100% - 1180px)/2));border-bottom:4px solid var(--gold)}
+.brand{font-size:19px;font-weight:800;letter-spacing:.2px}.tag{font-size:11px;letter-spacing:1.6px;color:#dce6f0;margin-top:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 22px 60px}
+.hero{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;margin-bottom:22px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:1.5px;color:var(--red);text-transform:uppercase}
+h1{font-size:34px;line-height:1.1;color:var(--navy);margin:6px 0 8px}.sub{color:var(--muted);max-width:690px;margin:0}
+.updated{font-size:12px;color:var(--muted);text-align:right;white-space:nowrap}
+.notice{background:var(--pale-gold);border:1px solid #ead69e;border-left:5px solid var(--gold);padding:13px 16px;border-radius:8px;margin:20px 0 22px}
+.notice strong{display:block;color:#624a0e;margin-bottom:3px}.notice p{margin:0;color:#5d533a;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0}
+.stat,.panel,.decision{background:white;border:1px solid var(--line);border-radius:10px;box-shadow:0 2px 8px #152b4308}
+.stat{padding:16px 18px}.stat .n{font-size:27px;font-weight:800;color:var(--navy)}.stat .k{font-size:12px;color:var(--muted);font-weight:700}
+.layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:18px;align-items:start}
+.panel{padding:18px;position:sticky;top:12px}.panel h2{font-size:15px;color:var(--navy);margin:0 0 14px}
+label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin:14px 0 5px}
+input,select{width:100%;border:1px solid #ccd5df;border-radius:7px;padding:10px 11px;font:inherit;background:white;color:var(--ink)}
+input:focus,select:focus{outline:2px solid #8eafd0;outline-offset:1px}
+.clear{width:100%;margin-top:16px;border:1px solid var(--line);border-radius:7px;background:var(--pale-blue);padding:9px;color:var(--navy);font-weight:700;cursor:pointer}
+.results-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 12px}.results-head h2{font-size:18px;color:var(--navy);margin:0}.count{font-size:12px;color:var(--muted)}
+.cards{display:grid;gap:11px}.decision{padding:17px 18px}.decision h3{font-size:17px;color:var(--navy);margin:0 0 7px}.meta{font-size:12px;color:var(--muted);display:flex;gap:8px 14px;flex-wrap:wrap}
+.pill{display:inline-block;border-radius:30px;padding:3px 9px;font-size:10px;font-weight:800;letter-spacing:.3px;background:var(--pale-gold);color:#6b5011;text-transform:uppercase;margin:10px 6px 0 0}
+.pill.red{background:#fbecee;color:#8e2028}.pill.blue{background:var(--pale-blue);color:var(--navy)}
+.topics{font-size:12px;color:#526173;margin-top:9px}.actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:12px;font-size:13px}
+.details{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:#4d5b6a}.details p{margin:5px 0}
+.empty,.loading{padding:28px;background:white;border:1px dashed #c8d2de;border-radius:10px;text-align:center;color:var(--muted)}
+.coverage{margin-top:20px}.coverage details{background:white;border:1px solid var(--line);border-radius:9px;padding:14px 17px}.coverage summary{font-weight:700;color:var(--navy);cursor:pointer}.source-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:12px}.source-table th,.source-table td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}.status{font-weight:700}.footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+@media(max-width:760px){.hero{display:block}.updated{text-align:left;margin-top:10px}.layout{grid-template-columns:1fr}.panel{position:static}.stats{grid-template-columns:1fr 1fr}h1{font-size:29px}}
+@media(max-width:420px){.stats{grid-template-columns:1fr}.wrap{padding-left:14px;padding-right:14px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">WorkersCompensation.com</div><div class="tag">YOUR INDUSTRY. YOUR RESOURCE.</div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">Legal intelligence pilot</div><h1>Daily Decisions</h1><p class="sub">Discover and explore workers’ compensation court and administrative decision sources in one searchable place.</p></div><div class="updated" id="updated">Loading report information…</div></section>
+<div class="notice"><strong>Important: discovery is not verification.</strong><p>This pilot displays candidate links found by automated source monitoring. A candidate is not necessarily a newly issued decision. Decision dates, captions, subject tags, and document relevance may require editorial confirmation. This is not a complete nationwide database or legal advice.</p></div>
+<section class="stats">
+<div class="stat"><div class="n" id="candidateTotal">—</div><div class="k">CANDIDATE LINKS IN CATALOG</div></div>
+<div class="stat"><div class="n" id="jurisdictionTotal">—</div><div class="k">JURISDICTIONS REPRESENTED</div></div>
+<div class="stat"><div class="n" id="sourceTotal">—</div><div class="k">SOURCES CHECKED IN LATEST RUN</div></div>
+</section>
+<div class="layout">
+<aside class="panel"><h2>Find a decision</h2>
+<label for="q">Search case name, court, topic, or keyword</label><input id="q" type="search" placeholder="e.g. medical treatment">
+<label for="state">Jurisdiction</label><select id="state"><option value="">All jurisdictions</option></select>
+<label for="topic">Subject</label><select id="topic"><option value="">All subjects</option></select>
+<label for="kind">Decision type</label><select id="kind"><option value="">All types</option><option value="administrative">Administrative</option><option value="court">Court</option><option value="federal administrative">Federal administrative</option></select>
+<label for="status">Editorial status</label><select id="status"><option value="">All statuses</option><option value="pending_editorial_verification">Pending editorial verification</option></select>
+<button class="clear" id="clear">Clear filters</button>
+</aside>
+<section><div class="results-head"><h2>Decision candidates</h2><div class="count" id="resultCount"></div></div><div class="cards" id="cards"><div class="loading">Loading decision catalog…</div></div></section>
+</div>
+<section class="coverage"><details><summary>Source monitoring status and coverage notes</summary><p id="coverageNote" class="sub"></p><div id="sourceStatus"></div></details></section>
+<footer class="footer">WorkersCompensation.com Daily Decisions · Pilot interface · Always consult the issuing tribunal’s original document and applicable law.</footer>
+</main>
+<script>
+let catalog={decisions:[],source_checks:[]};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function options(id,values){const el=$(id);[...new Set(values.filter(Boolean))].sort().forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;el.appendChild(o)})}
+function render(){
+ const q=$("q").value.trim().toLowerCase(),state=$("state").value,topic=$("topic").value,kind=$("kind").value,status=$("status").value;
+ const rows=catalog.decisions.filter(d=>{
+  const hay=[d.case_name_or_title,d.jurisdiction,d.court_or_agency,...(d.topics||[])].join(" ").toLowerCase();
+  return (!q||hay.includes(q))&&(!state||d.jurisdiction===state)&&(!topic||(d.topics||[]).includes(topic))&&(!kind||d.decision_type===kind)&&(!status||d.review_status===status)
+ });
+ $("resultCount").textContent=rows.length+" of "+catalog.decisions.length+" records";
+ $("cards").innerHTML=rows.length?rows.map((d,i)=>'<article class="decision"><h3>'+esc(d.case_name_or_title||"Untitled candidate")+'</h3><div class="meta"><span>'+esc(d.jurisdiction||"Jurisdiction not identified")+'</span><span>'+esc(d.court_or_agency||"Issuing body not identified")+'</span><span>Decision date: '+esc(d.decision_date||"Not extracted")+'</span></div><span class="pill red">Pending editorial verification</span><span class="pill blue">'+esc(d.decision_type||"Type not classified")+'</span><div class="topics">Preliminary subject: '+esc((d.topics||[]).join(", ")||"Not classified")+'</div><div class="actions"><a href="'+esc(d.decision_url||"#")+'" target="_blank" rel="noopener">Open decision document ↗</a><a href="'+esc(d.source_url||"#")+'" target="_blank" rel="noopener">Issuing source page ↗</a><a href="#" data-detail="'+i+'" class="detail-link">Record details</a></div><div class="details" hidden id="detail-'+i+'"><p><b>First appeared in report:</b> '+esc(d.discovered_on||"Not recorded")+'</p><p><b>Editorial note:</b> '+esc(d.note||"No editorial note supplied.")+'</p><p><b>Internal candidate ID:</b> '+esc(d.id||"Not available")+'</p></div></article>').join(""):'<div class="empty">No candidate records match these filters. Try broadening your search.</div>';
+ document.querySelectorAll(".detail-link").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();const el=$("detail-"+a.dataset.detail);el.hidden=!el.hidden;a.textContent=el.hidden?"Record details":"Hide details"}));
+}
+async function init(){
+ try{
+  const res=await fetch("./catalog.json");if(!res.ok)throw new Error("Could not load catalog.json");catalog=await res.json();
+  const decisions=catalog.decisions||[];
+  $("candidateTotal").textContent=decisions.length;
+  $("jurisdictionTotal").textContent=new Set(decisions.map(d=>d.jurisdiction).filter(Boolean)).size;
+  $("sourceTotal").textContent=(catalog.source_checks||[]).length;
+  $("updated").textContent="Latest monitor report: "+(catalog.latest_report_date||"Not available");
+  $("coverageNote").textContent=catalog.coverage_notice||"Pilot monitoring only; source checks do not establish complete coverage.";
+  options("state",decisions.map(d=>d.jurisdiction));options("topic",decisions.flatMap(d=>d.topics||[]));
+  $("sourceStatus").innerHTML='<table class="source-table"><thead><tr><th>Jurisdiction</th><th>Source</th><th>Status</th><th>New candidates</th></tr></thead><tbody>'+(catalog.source_checks||[]).map(s=>'<tr><td>'+esc(s.jurisdiction)+'</td><td>'+esc(s.name)+'</td><td class="status">'+esc(s.status)+'</td><td>'+esc(s.new_candidates??0)+'</td></tr>').join("")+'</tbody></table>';
+  render();
+ }catch(err){$("cards").innerHTML='<div class="empty">The dashboard could not load its catalog. Check that catalog.json is present beside this page.</div>';$("updated").textContent="Catalog unavailable"}
+}
+["q","state","topic","kind","status"].forEach(id=>$(id).addEventListener(id==="q"?"input":"change",render));
+$("clear").addEventListener("click",()=>{["q","state","topic","kind","status"].forEach(id=>$(id).value="");render()});
+init();
+</script>
+</body></html>
