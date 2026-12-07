@@ -7,6 +7,7 @@ on:
       - main
       - feature/conference-companion-wordpress
       - feature/conference-companion-text-only
+      - fix/conference-companion-plugin-zip-structure
     paths:
       - "conference-companion/**"
       - ".github/workflows/package-conference-companion.yml"
@@ -29,8 +30,7 @@ jobs:
 
       - name: Build installable WordPress plugin ZIP
         run: |
-          cd conference-companion
-          zip -r ../conference-companion-wordpress.zip . -x "*.DS_Store"
+          zip -r conference-companion-wordpress.zip conference-companion -x "*.DS_Store"
 
       - name: Upload plugin ZIP
         uses: actions/upload-artifact@v4
