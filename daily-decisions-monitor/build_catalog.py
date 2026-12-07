@@ -43,7 +43,7 @@ def main():
         )
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Built dashboard catalog: {len(decisions)} unique candidate links from {len(reports)} reports.")
 
 if __name__ == "__main__":
