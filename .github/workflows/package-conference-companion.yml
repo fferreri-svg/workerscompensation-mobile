@@ -1,0 +1,40 @@
+name: Package Conference Companion WordPress Plugin
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    - feature/conference-companion-wordpress
+    paths:
+      - "conference-companion/**"
+      - ".github/workflows/package-conference-companion.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Check JavaScript syntax
+        run: node --check conference-companion/assets/conference-companion.js
+
+      - name: Check PHP syntax
+        run: php -l conference-companion/conference-companion.php
+
+      - name: Build installable WordPress plugin ZIP
+        run: |
+          cd conference-companion
+          zip -r ../conference-companion-wordpress.zip . -x "*.DS_Store"
+
+      - name: Upload plugin ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: conference-companion-wordpress
+          path: conference-companion-wordpress.zip
+          if-no-files-found: error
+          retention-days: 30
