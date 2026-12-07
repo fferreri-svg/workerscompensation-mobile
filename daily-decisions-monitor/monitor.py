@@ -59,6 +59,38 @@ class LinkParser(HTMLParser):
             self._href = None
             self._text = []
 
+class WCABRowParser(HTMLParser):
+    """Extract dated PDF decision links from WCAB listing table rows."""
+    def __init__(self):
+        super().__init__()
+        self.rows = []
+        self.row = None
+        self.anchor = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag.lower() == "tr":
+            self.row = {"text": [], "links": []}
+        elif tag.lower() == "a" and self.row is not None:
+            self.anchor = {"href": attrs.get("href"), "text": []}
+
+    def handle_data(self, data):
+        if self.row is not None:
+            self.row["text"].append(data)
+        if self.anchor is not None:
+            self.anchor["text"].append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "a" and self.anchor is not None:
+            self.row["links"].append({
+                "href": self.anchor["href"],
+                "text": " ".join(" ".join(self.anchor["text"]).split())
+            })
+            self.anchor = None
+        elif tag.lower() == "tr" and self.row is not None:
+            self.rows.append(self.row)
+            self.row = None
+
 def load_json(path, fallback):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -78,6 +110,31 @@ def classify(text):
     return found or ["Needs Editorial Classification"]
 
 def candidate_links(source, html):
+    # WCAB's listing uses dated table rows whose PDF link labels are case names.
+    # Generic keyword matching misses these labels and also over-matches navigation.
+    if source.get("id") in ("ca-wcab", "ca-wcab-enbanc"):
+        rows = WCABRowParser()
+        rows.feed(html)
+        results = []
+        for row in rows.rows:
+            row_text = " ".join(" ".join(row["text"]).split())
+            match = re.search(r"\\b(\\d{1,2}/\\d{1,2}/\\d{4})\\b", row_text)
+            decision_date = None
+            if match:
+                try:
+                    decision_date = datetime.strptime(match.group(1), "%m/%d/%Y").date().isoformat()
+                except ValueError:
+                    pass
+            for link in row["links"]:
+                href = link.get("href")
+                if not href or not href.lower().split("?", 1)[0].endswith(".pdf"):
+                    continue
+                absolute = urljoin(source["url"], href)
+                title = link["text"] or absolute.rsplit("/", 1)[-1]
+                results.append({"title": title[:400], "url": absolute, "decision_date": decision_date})
+        if results:
+            return results
+
     parser = LinkParser()
     parser.feed(html)
     results = []
@@ -91,7 +148,7 @@ def candidate_links(source, html):
         if absolute.rstrip("/") == source["url"].rstrip("/"):
             continue
         title = label or absolute.rsplit("/", 1)[-1] or source["name"]
-        results.append({"title": title[:400], "url": absolute})
+        results.append({"title": title[:400], "url": absolute, "decision_date": None})
     return results
 
 def main():
@@ -130,7 +187,7 @@ def main():
                 record = {
                     "id": key, "case_name_or_title": item["title"], "jurisdiction": source["jurisdiction"],
                     "court_or_agency": source["name"], "decision_type": source["kind"],
-                    "decision_date": None, "publication_date": None, "topics": classify(item["title"]),
+                    "decision_date": item.get("decision_date"), "publication_date": None, "topics": classify(item["title"]),
                     "source_url": source["url"], "decision_url": item["url"],
                     "review_status": "pending_editorial_verification",
                     "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text."
