@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T13:47:43.650400+00:00",
-  "latest_report_date": "2026-12-09",
-  "candidate_count": 27,
+  "generated_at": "2026-12-10T13:56:11.970433+00:00",
+  "latest_report_date": "2026-12-10",
+  "candidate_count": 32,
   "source_checks": [
     {
       "id": "ca-wcab",
       "name": "Workers' Compensation Appeals Board — Panel Decisions",
       "jurisdiction": "California",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
@@ -19,7 +19,7 @@
       "name": "Workers' Compensation Appeals Board — En Banc Decisions",
       "jurisdiction": "California",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
@@ -30,18 +30,18 @@
       "name": "Office of the Judges of Compensation Claims — Decisions",
       "jurisdiction": "Florida",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
-      "new_candidates": 1,
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
+      "new_candidates": 5,
       "error": null,
       "final_url": "https://www.jcc.state.fl.us/JCC/Decisions/",
-      "candidate_links_seen": 18
+      "candidate_links_seen": 23
     },
     {
       "id": "tx-dwc",
       "name": "Division of Workers' Compensation — Administrative Decisions",
       "jurisdiction": "Texas",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.tdi.texas.gov/WC/admindecisions.html",
@@ -52,7 +52,7 @@
       "name": "Industrial Commission — Judicial Decisions",
       "jurisdiction": "North Carolina",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.ic.nc.gov/legal-resources/judicial-decisions",
@@ -63,7 +63,7 @@
       "name": "Workers' Compensation Court of Appeals — Decisions Search",
       "jurisdiction": "Minnesota",
       "status": "manual_review_required",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "name": "Workers' Compensation Board — Hearings and Decisions",
       "jurisdiction": "New York",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.wcb.ny.gov/content/main/hearings.jsp",
@@ -83,7 +83,7 @@
       "name": "Employees' Compensation Appeals Board — Decisions and Orders",
       "jurisdiction": "Federal",
       "status": "source_error",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": "HTTP Error 403: Forbidden"
     },
@@ -92,7 +92,7 @@
       "name": "Benefits Review Board — Decisions",
       "jurisdiction": "Federal",
       "status": "source_error",
-      "checked_at": "2026-12-09T13:47:43.650400+00:00",
+      "checked_at": "2026-12-10T13:56:11.970433+00:00",
       "new_candidates": 0,
       "error": "HTTP Error 403: Forbidden"
     }
@@ -321,6 +321,23 @@
       "discovered_on": "2026-12-08"
     },
     {
+      "id": "7fc5df0db2dab742526f2e27143056bb43933a327bb3f1c59a51064ad207c14d",
+      "case_name_or_title": "Order Denying Entitlement to Contested Attorney Fee",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26002807_358_12092026_09081625_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-10"
+    },
+    {
       "id": "113dd65b75f91167f4b36c488ff449928181ce8f2430167b0931ec26c843aeab",
       "case_name_or_title": "Order Awarding Contested Costs",
       "jurisdiction": "Florida",
@@ -336,6 +353,23 @@
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
       "discovered_on": "2026-12-01"
+    },
+    {
+      "id": "9ba38a441f7876e3e272e2dac7f381add6bf8448a2b1557a70e0749fd3a28cf0",
+      "case_name_or_title": "Order Awarding Contested Appellate Attorney Fee",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/22028381_362_12092026_16342149_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-10"
     },
     {
       "id": "fbb38b0cf91534e7e02796a9d7f0605aef5dadbcc59040c36d726fef075ec51c",
@@ -525,6 +559,40 @@
       "discovered_on": "2026-12-09"
     },
     {
+      "id": "0050098b6baa20ba8ace45308f34ab379a4c534774d312c580ab89c7327662fd",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26006549_229_12092026_15273142_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-10"
+    },
+    {
+      "id": "04d566bfe320a647e8d6e821f99329c003a149d03dcad64db7f97426d4c4ae02",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/23003088_229_12092026_13220141_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-10"
+    },
+    {
       "id": "cbd3176f5624e6aca891597d09ae51fe119073e9e77e34c947b68669fb8020c8",
       "case_name_or_title": "Compensation Order",
       "jurisdiction": "Florida",
@@ -557,6 +625,23 @@
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
       "discovered_on": "2026-12-04"
+    },
+    {
+      "id": "8a5de51e70a3b4d349ef585dfee486c16dc5c79bfe9fbe1c326705409cda7c70",
+      "case_name_or_title": "Amended Order Awarding Contested Appellate Attorney Fee (Amended to Correct Dates)",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/22028381_362_12092026_16505849_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-10"
     }
   ]
 }
