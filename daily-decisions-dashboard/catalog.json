@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-14T13:59:45.564512+00:00",
-  "latest_report_date": "2026-12-14",
-  "candidate_count": 44,
+  "generated_at": "2026-12-15T13:49:10.868953+00:00",
+  "latest_report_date": "2026-12-15",
+  "candidate_count": 65,
   "source_checks": [
     {
       "id": "ca-wcab",
       "name": "Workers' Compensation Appeals Board — Panel Decisions",
       "jurisdiction": "California",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
-      "new_candidates": 0,
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
+      "new_candidates": 18,
       "error": null,
       "final_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
-      "candidate_links_seen": 5804
+      "candidate_links_seen": 5822
     },
     {
       "id": "ca-wcab-enbanc",
       "name": "Workers' Compensation Appeals Board — En Banc Decisions",
       "jurisdiction": "California",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dir.ca.gov/wcab/wcab_enbanc.htm",
@@ -30,18 +30,18 @@
       "name": "Office of the Judges of Compensation Claims — Decisions",
       "jurisdiction": "Florida",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
-      "new_candidates": 1,
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
+      "new_candidates": 3,
       "error": null,
       "final_url": "https://www.jcc.state.fl.us/JCC/Decisions/",
-      "candidate_links_seen": 24
+      "candidate_links_seen": 27
     },
     {
       "id": "tx-dwc",
       "name": "Division of Workers' Compensation — Administrative Decisions",
       "jurisdiction": "Texas",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.tdi.texas.gov/WC/admindecisions.html",
@@ -52,7 +52,7 @@
       "name": "Industrial Commission — Judicial Decisions",
       "jurisdiction": "North Carolina",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.ic.nc.gov/legal-resources/judicial-decisions",
@@ -63,7 +63,7 @@
       "name": "Workers' Compensation Court of Appeals — Decisions Search",
       "jurisdiction": "Minnesota",
       "status": "manual_review_required",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null
     },
@@ -72,7 +72,7 @@
       "name": "Workers' Compensation Board — Hearings and Decisions",
       "jurisdiction": "New York",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.wcb.ny.gov/content/main/hearings.jsp",
@@ -83,7 +83,7 @@
       "name": "Employees' Compensation Appeals Board — Decisions and Orders",
       "jurisdiction": "Federal",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dol.gov/agencies/ecab/decisions",
@@ -94,7 +94,7 @@
       "name": "Benefits Review Board — Decisions",
       "jurisdiction": "Federal",
       "status": "checked_candidates_found",
-      "checked_at": "2026-12-14T13:59:45.564512+00:00",
+      "checked_at": "2026-12-15T13:49:10.868953+00:00",
       "new_candidates": 0,
       "error": null,
       "final_url": "https://www.dol.gov/agencies/brb/decisions",
@@ -103,6 +103,193 @@
   ],
   "coverage_notice": "This is a pilot discovery report. A source fetch is not proof of complete coverage. Candidates require verification; source errors and manual-review sources are reported separately.",
   "decisions": [
+    {
+      "id": "7a549b1f6a9e5f82cd21b965da7f015a7688d25c659595ae6c59a35028ef39da",
+      "case_name_or_title": "Olivas, David",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-08",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/David-OLIVAS-ADJ14297399-ADJ14297412.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "c03767bafdc3f87b33d8aa7f8942ccf3058fce6914b0c2e54347752760445e56",
+      "case_name_or_title": "Laijonmaa, Cintia",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-08",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Cintia-LAIJONMAA-ADJ12021233.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "e730388c412310907d090cf2f8f619aa12bb5534253f681a45cd9e22dc16fe85",
+      "case_name_or_title": "Cooper, Laurie",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-08",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Laurie-COOPER-ADJ10381024-ADJ10517632.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "094db9ab685e0550a855da256e3167b6bc8ed6720bdde440e8c3a0e974e3b6fa",
+      "case_name_or_title": "Valero, Lynda",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-07",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Lynda-VALERO-ADJ11248872.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "1d0adec36867b95183882867890f1cbaa0359a251a402782f3cdf0034f9470e4",
+      "case_name_or_title": "Hernandez, Efrain",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-07",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Efrain-HERNANDEZ-ADJ10895070.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "6580bab33242944aec749de54679870b116061b6c39477f00c12ebe43140e74f",
+      "case_name_or_title": "Givant, Adriane",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-07",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Adriane-GIVANT-ADJ11914232.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "d36dc29b3608b81954fe3919654ded765e421bff09c4eeee209a951fe2c8336c",
+      "case_name_or_title": "Ford, Starcania",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-07",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Starcania-FORD-ADJ19073551-ADJ19073552.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "97cd8d5237340a2c9cbaef74d575241947b768d7a05864330baddde9cc955fcf",
+      "case_name_or_title": "Stephens, Paul",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-04",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Paul-STEPHENS-ADJ14145123.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "fbd375bccbef7fdd7d0f42b43b4ff446d39f132c1767737881acb199f29d25ba",
+      "case_name_or_title": "Rios, Patricia",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-04",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Patricia-RIOS-ADJ11832410-ADJ13464171.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "59ef49031f4d0d9888c13e6b9fdfd65eb4165ae563d5cbd0a6e68dff6eb4696a",
+      "case_name_or_title": "Lunsford, Laura",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-04",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Laura-LUNSFORD-ADJ11492085.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "c81e7e1382319262c0194ff713e84635da078b3b8560dadaa2b7db8f155aa6b4",
+      "case_name_or_title": "Alas, Martha Alicia",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-12-04",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Martha-Alicia-ALAS-ADJ10102441.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
     {
       "id": "df8ab14a4dfe22dcf8a83c437e96b4ac1197fdc23a74275e846eefaa18458a7a",
       "case_name_or_title": "Urias, Leticia",
@@ -119,6 +306,57 @@
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
       "discovered_on": "2026-12-08"
+    },
+    {
+      "id": "d6a276780e843c710f0ca3c870cc048a222b989eb2000cd954e2b6733dfd0a6b",
+      "case_name_or_title": "Torres, Jose",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-30",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Jose-TORRES-ADJ20330773.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "c7e3b3b3f5bb88c1121f9b53f81d55b6ab51579c33d1a06401c054bd29e39515",
+      "case_name_or_title": "Ramirez, Yolanda",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-30",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Yolanda-RAMIREZ-ADJ20377197.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "4a11d7f0380dcfeef27589eb94e8745ad58878fe414a70338709adc3d5b75b4d",
+      "case_name_or_title": "Jimenez, Ernesto",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-30",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Ernesto-JIMENEZ-ADJ9971925.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
     },
     {
       "id": "e69015fb73598038e00f67bab376274c336ae388b5adeddf04c552af2084661c",
@@ -223,6 +461,23 @@
       "discovered_on": "2026-12-08"
     },
     {
+      "id": "c097c6ba645bc79daa17c59660140126c3bdbc28728d562ef27376656b4f22cb",
+      "case_name_or_title": "Call, Kimberly",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-30",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Kimberly-CALL-ADJ15216144-ADJ11944898.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
       "id": "a54ccca7e128ee2bf6c45743033764398c588337707b8203996019dd7f55fb91",
       "case_name_or_title": "Bourdage, Dean",
       "jurisdiction": "California",
@@ -274,6 +529,23 @@
       "discovered_on": "2026-12-08"
     },
     {
+      "id": "9a46951d015cf2c8f710b067cb1c92ffcc71a559682044b294f41274162beb24",
+      "case_name_or_title": "Duarte, Sandra",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-24",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Sandra-DUARTE-ADJ19946597.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
       "id": "c5b82227a2be8fbf7ed4d262db6fcce80f1c9bd64d54f79f9ce637a8d66a6901",
       "case_name_or_title": "Garcia Fraire, Martin",
       "jurisdiction": "California",
@@ -308,6 +580,23 @@
       "discovered_on": "2026-12-08"
     },
     {
+      "id": "3454f78bbd646f3b3b6e826e39b26b2516b656f106be259409a241127cbc63e4",
+      "case_name_or_title": "Badran, Patricia",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-17",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Patricia-BADRAN-ADJ18935916-ADJ18924349-ADJ20451461.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
       "id": "cadc5999c8bb634ae8f2e686518f4436b51c471c517531a6bb7797cfd8b98a7a",
       "case_name_or_title": "Barrera, Edwin",
       "jurisdiction": "California",
@@ -323,6 +612,23 @@
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
       "discovered_on": "2026-12-08"
+    },
+    {
+      "id": "8ff5db0361b3ed5f272eba4df7a095a46cc98cff9ec1ce17bb55de4392845a81",
+      "case_name_or_title": "Mckinley, Cynthia",
+      "jurisdiction": "California",
+      "court_or_agency": "Workers' Compensation Appeals Board — Panel Decisions",
+      "decision_type": "administrative",
+      "decision_date": "2026-11-13",
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.dir.ca.gov/WCAB/wcab-Decisions.htm",
+      "decision_url": "https://www.dir.ca.gov/wcab/Panel-Decisions-2026/Cynthia-MCKINLEY-ADJ7240463.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
     },
     {
       "id": "7fc5df0db2dab742526f2e27143056bb43933a327bb3f1c59a51064ad207c14d",
@@ -357,6 +663,23 @@
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
       "discovered_on": "2026-12-01"
+    },
+    {
+      "id": "17fdda4bff27f7ba549addbe56a46a129eccd87cbe254bbc4953b33c33a751f1",
+      "case_name_or_title": "Order Awarding Contested Attorney Fee",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/22018703_357_12142026_11515044_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
     },
     {
       "id": "9ba38a441f7876e3e272e2dac7f381add6bf8448a2b1557a70e0749fd3a28cf0",
@@ -748,6 +1071,40 @@
       "review_status": "pending_editorial_verification",
       "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
       "discovered_on": "2026-12-14"
+    },
+    {
+      "id": "4124954369bea6881307d563b9a304e4b41cb437ce5e97f27abed8f872d12e0a",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/26011594_229_12142026_13431625_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
+    },
+    {
+      "id": "8c72c1b0656c9ce30f05152a9f7f09174d41c863c55d8235a5047c69ea4fc26d",
+      "case_name_or_title": "Final Compensation Order",
+      "jurisdiction": "Florida",
+      "court_or_agency": "Office of the Judges of Compensation Claims — Decisions",
+      "decision_type": "administrative",
+      "decision_date": null,
+      "publication_date": null,
+      "topics": [
+        "Needs Editorial Classification"
+      ],
+      "source_url": "https://www.jcc.state.fl.us/JCC/Decisions",
+      "decision_url": "https://www.fljcc.org/Finals/25012476_229_12142026_09251922_i.pdf",
+      "review_status": "pending_editorial_verification",
+      "note": "Candidate link discovered from an official source page. Confirm that it is a new workers' compensation decision and verify dates and document text.",
+      "discovered_on": "2026-12-15"
     },
     {
       "id": "cbd3176f5624e6aca891597d09ae51fe119073e9e77e34c947b68669fb8020c8",
